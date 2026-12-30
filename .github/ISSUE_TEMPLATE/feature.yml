@@ -1,0 +1,21 @@
+name: Feature request
+description: Something Spellbook could do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do
+      description: What you type today, and where Spellbook gets in the way. Everyone can read this, so leave out private text.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+      description: How you'd like it to work. Rough is fine.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part
+      options: [Spells, Charms, Hexes, The Gallery, The picker, The book and settings, Something else]

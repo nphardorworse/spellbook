@@ -1,0 +1,38 @@
+name: Bug report
+description: Something in Spellbook doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this. Please leave out passwords, private snippets and anything else you wouldn't post online.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: And what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. I typed /today and a space in Notes
+        2. ...
+  - type: input
+    id: app
+    attributes:
+      label: Which app you were typing in
+  - type: input
+    id: version
+    attributes:
+      label: Spellbook version
+      description: In Spellbook's menu, choose About Spellbook
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+    validations:
+      required: true
